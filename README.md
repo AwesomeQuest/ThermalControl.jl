@@ -34,7 +34,7 @@ The package is not registered. Install directly from GitHub:
 
 ```julia
 using Pkg
-Pkg.add(url="https://github.com/YOUR_USERNAME/ThermalControl.jl")
+Pkg.add(url="https://github.com/AwesomeQuest/ThermalControl.jl")
 ```
 
 Then instantiate the environment:
@@ -52,7 +52,7 @@ You can also install ThermalControl as a command-line app. This creates a `therm
 
 ```julia
 using Pkg
-Pkg.Apps.add(url="https://github.com/YOUR_USERNAME/ThermalControl.jl")
+Pkg.Apps.add(url="https://github.com/AwesomeQuest/ThermalControl.jl")
 ```
 
 Make sure `~/.julia/bin` is in your PATH, then run:
